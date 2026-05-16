@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MASTERY CLC. — C-Level Consultancy. Bologna / Italia.</title>
+<meta name="description" content="Consulenza al livello C. Lavoriamo accanto a CEO, board e investitori. Documenti brevi. Posizioni nette.">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MASTERY CLC.">
+<meta property="og:title" content="MASTERY CLC. — C-Level Consultancy.">
+<meta property="og:description" content="Consulenza al livello C. Lavoriamo accanto a CEO, board e investitori. Documenti brevi. Posizioni nette.">
+<meta property="og:url" content="https://dzukky.github.io/masteryclc-site/">
+<meta property="og:image" content="https://dzukky.github.io/masteryclc-site/og.png">
+<meta property="og:image:secure_url" content="https://dzukky.github.io/masteryclc-site/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MASTERY CLC.">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_US">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MASTERY CLC. — C-Level Consultancy.">
+<meta name="twitter:description" content="Consulenza al livello C. Bologna / Italia.">
+<meta name="twitter:image" content="https://dzukky.github.io/masteryclc-site/og.png">
+<meta name="twitter:image:alt" content="MASTERY CLC.">
+
+<!-- Theme -->
+<meta name="theme-color" content="#002FA7">
+<meta name="msapplication-TileColor" content="#002FA7">
+
+<!-- Canonical -->
+<link rel="canonical" href="https://dzukky.github.io/masteryclc-site/">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+
+<style>
+  :root { --klein: #002FA7; --paper: #FFFFFF; --ink: #0A0A0A; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background: var(--klein); color: var(--paper); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+  .display { font-family: 'Anton', 'Helvetica Neue', sans-serif; font-weight: 400; line-height: 1.02; letter-spacing: 0; text-transform: uppercase; }
+  .subhead { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; font-size: 11px; }
+  .micro { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; font-size: 10px; }
+
+  /* NAV */
+  nav.top { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: var(--klein); border-bottom: 0.5px solid rgba(255,255,255,0.3); padding: 18px 32px; display: flex; align-items: center; justify-content: space-between; }
+  nav.top .brand { font-family: 'Anton', sans-serif; font-size: 22px; color: var(--paper); letter-spacing: 0; text-decoration: none; }
+  nav.top .links { display: flex; gap: 36px; align-items: center; }
+  nav.top .links a { color: var(--paper); text-decoration: none; font-size: 11px; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; transition: opacity 0.2s; }
+  nav.top .links a:hover { opacity: 0.6; }
+  nav.top .cta { border: 0.5px solid var(--paper); padding: 10px 18px; color: var(--paper); text-decoration: none; font-size: 10px; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; transition: background 0.2s, color 0.2s; }
+  nav.top .cta:hover { background: var(--paper); color: var(--klein); }
+  .lang-toggle { display: flex; gap: 8px; margin-left: 20px; font-size: 10px; letter-spacing: 0.2em; }
+  .lang-toggle button { background: none; border: none; color: var(--paper); cursor: pointer; font-weight: 700; letter-spacing: 0.2em; font-size: 10px; opacity: 0.5; transition: opacity 0.2s; font-family: inherit; }
+  .lang-toggle button.active { opacity: 1; }
+  .lang-toggle .sep { opacity: 0.4; }
+
+  /* HERO */
+  .hero { min-height: 100vh; padding: 120px 32px 32px; display: flex; flex-direction: column; justify-content: space-between; border-bottom: 0.5px solid rgba(255,255,255,0.3); }
+  .hero-meta { display: flex; justify-content: space-between; padding-bottom: 24px; border-bottom: 0.5px solid rgba(255,255,255,0.3); }
+  .hero-meta span { font-size: 11px; font-weight: 700; letter-spacing: 0.32em; }
+  .hero-title { font-size: clamp(56px, 10vw, 160px); line-height: 1.02; margin: 60px 0; flex-grow: 1; display: flex; align-items: center; max-width: 12ch; }
+  .hero-bottom { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; padding-top: 24px; border-top: 0.5px solid rgba(255,255,255,0.3); align-items: end; }
+  .hero-payoff { font-size: 16px; line-height: 1.5; max-width: 480px; }
+  .hero-numbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .hero-num .n { font-family: 'Anton', sans-serif; font-size: clamp(32px, 4vw, 56px); line-height: 1; display: block; margin-bottom: 8px; }
+  .hero-num .lbl { font-size: 10px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0.8; }
+
+  /* TICKER */
+  .ticker { background: var(--klein); border-top: 0.5px solid rgba(255,255,255,0.3); border-bottom: 0.5px solid rgba(255,255,255,0.3); padding: 18px 0; overflow: hidden; white-space: nowrap; }
+  .ticker-track { display: inline-block; animation: scroll 40s linear infinite; font-size: 11px; font-weight: 700; letter-spacing: 0.32em; }
+  .ticker-track span { margin: 0 32px; }
+  @keyframes scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+  /* SECTIONS */
+  section { padding: 120px 32px; border-bottom: 0.5px solid rgba(255,255,255,0.3); }
+  section.light { background: var(--paper); color: var(--ink); border-bottom: 0.5px solid var(--klein); }
+  section.light .subhead, section.light .micro { color: var(--klein); }
+  .section-head { display: flex; justify-content: space-between; padding-bottom: 24px; margin-bottom: 60px; border-bottom: 0.5px solid currentColor; }
+  section.light .section-head { border-bottom-color: var(--klein); }
+  .section-head .num, .section-head .label { font-size: 11px; font-weight: 700; letter-spacing: 0.32em; }
+  .section-title { font-size: clamp(48px, 9vw, 140px); line-height: 1.02; margin-bottom: 40px; }
+
+  /* STUDIO */
+  .studio-content { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; margin-bottom: 80px; }
+  .studio-text { font-size: 18px; line-height: 1.6; max-width: 540px; }
+  .studio-text p + p { margin-top: 16px; }
+  .principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; padding-top: 40px; border-top: 0.5px solid var(--klein); }
+  .principle .num-big { font-family: 'Anton', sans-serif; font-size: 64px; line-height: 1; color: var(--klein); margin-bottom: 12px; }
+  .principle .lbl { margin-bottom: 12px; color: var(--klein); }
+  .principle p { font-size: 15px; line-height: 1.5; color: var(--ink); }
+
+  /* MANDATI */
+  .mandati-intro { font-size: 18px; line-height: 1.6; max-width: 540px; margin-bottom: 60px; }
+  .mandati-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; border-top: 0.5px solid rgba(255,255,255,0.3); }
+  .mandato { padding: 40px 32px 40px 0; border-bottom: 0.5px solid rgba(255,255,255,0.3); display: grid; grid-template-columns: 80px 1fr; gap: 24px; transition: padding 0.3s; }
+  .mandato:nth-child(odd) { border-right: 0.5px solid rgba(255,255,255,0.3); padding-right: 40px; }
+  .mandato:nth-child(even) { padding-left: 40px; }
+  .mandato:hover { background: rgba(255,255,255,0.04); }
+  .mandato .num-tag { font-family: 'Anton', sans-serif; font-size: 48px; line-height: 1; }
+  .mandato h3 { font-family: 'Helvetica Neue', sans-serif; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; font-size: 12px; margin-bottom: 12px; }
+  .mandato p { font-size: 14px; line-height: 1.55; opacity: 0.92; }
+
+  /* MANIFESTO */
+  .manifesto-content { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
+  .manifesto-text { font-size: 19px; line-height: 1.55; }
+  .manifesto-text p + p { margin-top: 20px; }
+  .manifesto-side { border-left: 0.5px solid rgba(255,255,255,0.3); padding-left: 40px; font-size: 14px; line-height: 1.6; opacity: 0.7; }
+  .manifesto-side .lbl-side { margin-bottom: 16px; opacity: 1; }
+
+  /* JOURNAL */
+  .journal-intro { font-size: 18px; line-height: 1.6; max-width: 540px; margin-bottom: 60px; color: var(--ink); }
+  .journal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .journal-tile { background: var(--klein); color: var(--paper); padding: 32px; aspect-ratio: 1/1.1; display: flex; flex-direction: column; justify-content: space-between; text-decoration: none; transition: background 0.3s; cursor: pointer; }
+  .journal-tile:hover { background: #001f7a; }
+  .journal-tile .top-row { display: flex; justify-content: space-between; font-size: 10px; font-weight: 700; letter-spacing: 0.3em; padding-bottom: 12px; border-bottom: 0.5px solid rgba(255,255,255,0.4); }
+  .journal-tile h3 { font-family: 'Anton', sans-serif; font-size: 32px; line-height: 1.05; font-weight: 400; margin-top: auto; text-transform: uppercase; }
+  .journal-tile .arrow { margin-top: 16px; font-size: 11px; font-weight: 700; letter-spacing: 0.3em; }
+
+  /* CONTATTI */
+  .contatti-content { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
+  .contatti-text { font-size: 18px; line-height: 1.6; max-width: 480px; }
+  .contatti-info { border-left: 0.5px solid rgba(255,255,255,0.3); padding-left: 40px; }
+  .founder-name { font-family: 'Anton', sans-serif; font-size: 40px; line-height: 1; margin-bottom: 8px; }
+  .founder-role { font-size: 11px; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; margin-bottom: 32px; opacity: 0.8; }
+  .contact-list { font-size: 14px; line-height: 2; }
+  .contact-list .key { display: inline-block; width: 20px; font-weight: 700; opacity: 0.7; }
+  .contact-list a { color: var(--paper); text-decoration: none; border-bottom: 0.5px solid rgba(255,255,255,0.4); }
+  .contact-list a:hover { border-bottom-color: var(--paper); }
+  .contatti-cta { margin-top: 60px; display: inline-block; border: 0.5px solid var(--paper); padding: 18px 28px; color: var(--paper); text-decoration: none; font-size: 11px; font-weight: 700; letter-spacing: 0.32em; text-transform: uppercase; transition: background 0.2s, color 0.2s; }
+  .contatti-cta:hover { background: var(--paper); color: var(--klein); }
+
+  /* FOOTER */
+  footer { padding: 40px 32px 32px; background: var(--klein); border-top: 0.5px solid rgba(255,255,255,0.3); }
+  .footer-top { display: flex; justify-content: space-between; align-items: flex-end; padding-bottom: 60px; border-bottom: 0.5px solid rgba(255,255,255,0.3); margin-bottom: 24px; }
+  .footer-brand { font-family: 'Anton', sans-serif; font-size: clamp(80px, 16vw, 240px); line-height: 1; }
+  .footer-meta { text-align: right; font-size: 11px; font-weight: 700; letter-spacing: 0.32em; line-height: 1.8; }
+  .footer-bottom { display: flex; justify-content: space-between; font-size: 10px; font-weight: 700; letter-spacing: 0.32em; opacity: 0.7; }
+
+  /* MOBILE */
+  @media (max-width: 900px) {
+    nav.top { padding: 14px 20px; flex-wrap: wrap; gap: 12px; }
+    nav.top .links { display: none; }
+    nav.top .links.mobile-open { display: flex; flex-direction: column; gap: 16px; width: 100%; padding-top: 16px; border-top: 0.5px solid rgba(255,255,255,0.3); }
+    nav.top .cta { padding: 8px 14px; font-size: 9px; }
+    .menu-toggle { display: block; background: none; border: 0.5px solid var(--paper); color: var(--paper); padding: 8px 12px; font-size: 10px; letter-spacing: 0.2em; cursor: pointer; font-family: inherit; font-weight: 700; text-transform: uppercase; }
+    .hero { padding: 100px 20px 24px; }
+    .hero-meta { flex-direction: column; gap: 6px; font-size: 9px; }
+    .hero-bottom { grid-template-columns: 1fr; gap: 40px; }
+    .hero-numbers { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    section { padding: 60px 20px; }
+    .studio-content, .manifesto-content, .contatti-content { grid-template-columns: 1fr; gap: 40px; }
+    .principles { grid-template-columns: 1fr; gap: 32px; }
+    .mandati-grid { grid-template-columns: 1fr; }
+    .mandato { padding: 32px 0 !important; border-right: none !important; }
+    .journal-grid { grid-template-columns: 1fr; }
+    .manifesto-side, .contatti-info { border-left: none; padding-left: 0; border-top: 0.5px solid rgba(255,255,255,0.3); padding-top: 24px; }
+    .footer-top { flex-direction: column; align-items: flex-start; gap: 24px; }
+    .footer-meta { text-align: left; }
+    .footer-bottom { flex-direction: column; gap: 8px; }
+  }
+  @media (min-width: 901px) { .menu-toggle { display: none; } }
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <a href="#top" class="brand">MASTERY CLC.</a>
+  <div class="links" id="navlinks">
+    <a href="#studio" data-it="Studio" data-en="Firm">Studio</a>
+    <a href="#mandati" data-it="Mandati" data-en="Engagements">Mandati</a>
+    <a href="#manifesto" data-it="Manifesto" data-en="Manifesto">Manifesto</a>
+    <a href="#journal" data-it="Journal" data-en="Journal">Journal</a>
+    <a href="#contatti" data-it="Contatti" data-en="Contact">Contatti</a>
+  </div>
+  <div style="display:flex; align-items:center; gap:16px;">
+    <div class="lang-toggle">
+      <button id="lang-it" class="active">IT</button>
+      <span class="sep">/</span>
+      <button id="lang-en">EN</button>
+    </div>
+    <a href="#contatti" class="cta" data-it="Prenota una call →" data-en="Book a call →">Prenota una call →</a>
+    <button class="menu-toggle" onclick="document.getElementById('navlinks').classList.toggle('mobile-open')">Menu</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-meta">
+    <span>N°001 · MMXXVI</span>
+    <span>BOLOGNA / ITALIA</span>
+    <span>C LEVEL CONSULTANCY</span>
+  </div>
+  <h1 class="display hero-title" data-it="CONSULENZA AL LIVELLO C." data-en="C-LEVEL CONSULTANCY.">CONSULENZA AL LIVELLO C.</h1>
+  <div class="hero-bottom">
+    <p class="hero-payoff" data-it="Lavoriamo accanto a CEO, board e investitori. Documenti brevi. Posizioni nette. Una decisione per pagina." data-en="We work alongside CEOs, boards and investors. Short documents. Clear positions. One decision per page.">Lavoriamo accanto a CEO, board e investitori. Documenti brevi. Posizioni nette. Una decisione per pagina.</p>
+    <div class="hero-numbers">
+      <div class="hero-num"><span class="n">14</span><span class="lbl" data-it="Mandati · 2026" data-en="Engagements · 2026">Mandati · 2026</span></div>
+      <div class="hero-num"><span class="n">06</span><span class="lbl" data-it="Paesi · EU/UK" data-en="Countries · EU/UK">Paesi · EU/UK</span></div>
+      <div class="hero-num"><span class="n">€2,4B</span><span class="lbl" data-it="EV gestito" data-en="EV managed">EV gestito</span></div>
+      <div class="hero-num"><span class="n">100%</span><span class="lbl" data-it="Referral" data-en="Referral">Referral</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span>STRATEGIC ADVISORY ·</span><span>BOARD READINESS ·</span><span>M&amp;A INTEGRATION ·</span><span>INVESTOR RELATIONS ·</span><span>EXECUTIVE COACHING ·</span><span>POST-MERGER ·</span>
+    <span>STRATEGIC ADVISORY ·</span><span>BOARD READINESS ·</span><span>M&amp;A INTEGRATION ·</span><span>INVESTOR RELATIONS ·</span><span>EXECUTIVE COACHING ·</span><span>POST-MERGER ·</span>
+  </div>
+</div>
+
+<!-- STUDIO -->
+<section id="studio" class="light">
+  <div class="section-head">
+    <span class="num">02 · STUDIO</span>
+    <span class="label" data-it="LO STUDIO" data-en="THE FIRM">LO STUDIO</span>
+  </div>
+  <h2 class="display section-title" style="color: var(--klein);" data-it="CHI SIAMO." data-en="THE FIRM.">CHI SIAMO.</h2>
+  <div class="studio-content">
+    <div class="studio-text">
+      <p data-it="Siamo una società di consulenza al livello C con sede a Bologna. Affianchiamo un numero limitato di clienti l'anno — CEO che riportano a un board, board che riportano a investitori, investitori che pretendono esecuzione." data-en="We are a C-level consulting firm based in Bologna. We work with a limited number of clients each year — CEOs reporting to a board, boards reporting to investors, investors who demand execution.">Siamo una società di consulenza al livello C con sede a Bologna. Affianchiamo un numero limitato di clienti l'anno — CEO che riportano a un board, board che riportano a investitori, investitori che pretendono esecuzione.</p>
+      <p data-it="Non scaliamo. Non franchising. Non subappaltiamo. Ogni mandato passa dal founder." data-en="We do not scale. We do not franchise. We do not subcontract. Every engagement runs through the founder.">Non scaliamo. Non franchising. Non subappaltiamo. Ogni mandato passa dal founder.</p>
+    </div>
+    <div></div>
+  </div>
+  <div class="principles">
+    <div class="principle">
+      <div class="num-big">01</div>
+      <div class="subhead lbl" data-it="Chiarezza" data-en="Clarity">Chiarezza</div>
+      <p data-it="Una pagina, un'idea, una decisione." data-en="One page. One idea. One decision.">Una pagina, un'idea, una decisione.</p>
+    </div>
+    <div class="principle">
+      <div class="num-big">02</div>
+      <div class="subhead lbl" data-it="Autorevolezza" data-en="Authority">Autorevolezza</div>
+      <p data-it="Documenti brevi e densi. Riunioni rare e preparate." data-en="Short, dense documents. Few meetings, fully prepared.">Documenti brevi e densi. Riunioni rare e preparate.</p>
+    </div>
+    <div class="principle">
+      <div class="num-big">03</div>
+      <div class="subhead lbl" data-it="Continuità" data-en="Continuity">Continuità</div>
+      <p data-it="Lo stesso interlocutore dal kickoff al closing." data-en="The same advisor from kickoff to closing.">Lo stesso interlocutore dal kickoff al closing.</p>
+    </div>
+  </div>
+</section>
+<!-- MANDATI -->
+<section id="mandati">
+  <div class="section-head">
+    <span class="num">03 · MANDATI</span>
+    <span class="label" data-it="AREE DI INTERVENTO" data-en="AREAS">AREE DI INTERVENTO</span>
+  </div>
+  <h2 class="display section-title" data-it="COSA FACCIAMO." data-en="WHAT WE DO.">COSA FACCIAMO.</h2>
+  <p class="mandati-intro" data-it="Sei aree di intervento. Ogni mandato è costruito su misura, ma il perimetro è sempre uno di questi." data-en="Six areas. Every engagement is tailored — but the perimeter is always one of these.">Sei aree di intervento. Ogni mandato è costruito su misura, ma il perimetro è sempre uno di questi.</p>
+  <div class="mandati-grid">
+    <div class="mandato">
+      <div class="num-tag">01</div>
+      <div>
+        <h3>Strategic Advisory</h3>
+        <p data-it="Affianchiamo il CEO nelle decisioni che non ammettono un secondo tentativo. Diagnosi, opzioni, raccomandazione." data-en="We advise the CEO on decisions that do not allow a second attempt. Diagnosis, options, recommendation.">Affianchiamo il CEO nelle decisioni che non ammettono un secondo tentativo. Diagnosi, opzioni, raccomandazione.</p>
+      </div>
+    </div>
+    <div class="mandato">
+      <div class="num-tag">02</div>
+      <div>
+        <h3>Board Readiness</h3>
+        <p data-it="Prepariamo il management alla relazione con il board. Materiali, sequenze, posture." data-en="We prepare management for the board relationship. Materials, sequencing, posture.">Prepariamo il management alla relazione con il board. Materiali, sequenze, posture.</p>
+      </div>
+    </div>
+    <div class="mandato">
+      <div class="num-tag">03</div>
+      <div>
+        <h3>M&amp;A Integration</h3>
+        <p data-it="Disegniamo il piano di integrazione prima del closing. Governance, deleghe, cadenze, perimetri." data-en="We design the integration plan before closing. Governance, delegations, cadence, perimeters.">Disegniamo il piano di integrazione prima del closing. Governance, deleghe, cadenze, perimetri.</p>
+      </div>
+    </div>
+    <div class="mandato">
+      <div class="num-tag">04</div>
+      <div>
+        <h3>Investor Relations</h3>
+        <p data-it="Costruiamo la relazione con gli investitori istituzionali. Documenti di reporting, sessioni di update, gestione delle aspettative." data-en="We structure the relationship with institutional investors. Reporting documents, update sessions, expectations management.">Costruiamo la relazione con gli investitori istituzionali. Documenti di reporting, sessioni di update, gestione delle aspettative.</p>
+      </div>
+    </div>
+    <div class="mandato">
+      <div class="num-tag">05</div>
+      <div>
+        <h3>Executive Coaching</h3>
+        <p data-it="Sessioni riservate con il CEO o singoli membri del leadership team. Periodicità definita, agenda chiusa, output operativi." data-en="Confidential sessions with the CEO or single members of the leadership team. Defined cadence, closed agenda, operational output.">Sessioni riservate con il CEO o singoli membri del leadership team. Periodicità definita, agenda chiusa, output operativi.</p>
+      </div>
+    </div>
+    <div class="mandato">
+      <div class="num-tag">06</div>
+      <div>
+        <h3>Post-Merger</h3>
+        <p data-it="Gestione dei primi cento giorni dopo un'operazione straordinaria. Stabilizzazione, retention, comunicazione interna." data-en="First hundred days after a major transaction. Stabilization, retention, internal communication.">Gestione dei primi cento giorni dopo un'operazione straordinaria. Stabilizzazione, retention, comunicazione interna.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- MANIFESTO -->
+<section id="manifesto">
+  <div class="section-head">
+    <span class="num">04 · MANIFESTO</span>
+    <span class="label" data-it="METODO" data-en="METHOD">METODO</span>
+  </div>
+  <h2 class="display section-title" data-it="COME LAVORIAMO." data-en="HOW WE WORK.">COME LAVORIAMO.</h2>
+  <div class="manifesto-content">
+    <div class="manifesto-text">
+      <p data-it="Lavoriamo per pochi. Diciamo no spesso. Non vendiamo ore, vendiamo decisioni." data-en="We work for few. We say no often. We do not sell hours — we sell decisions.">Lavoriamo per pochi. Diciamo no spesso. Non vendiamo ore, vendiamo decisioni.</p>
+      <p data-it="Ogni mandato comincia con un assessment di quattro settimane. Se non troviamo un perimetro chiaro, restituiamo il fee e chiudiamo. È successo. Succederà ancora." data-en="Every engagement starts with a four-week assessment. If we cannot define a clear perimeter, we return the fee and close. It has happened. It will happen again.">Ogni mandato comincia con un assessment di quattro settimane. Se non troviamo un perimetro chiaro, restituiamo il fee e chiudiamo. È successo. Succederà ancora.</p>
+      <p data-it="Non firmiamo NDA reciproci con clausole asimmetriche. Non accettiamo success fee legati a operazioni che dobbiamo noi stessi raccomandare. Non lavoriamo per concorrenti diretti nello stesso anno fiscale." data-en="We do not sign reciprocal NDAs with asymmetric clauses. We do not accept success fees tied to transactions we ourselves must recommend. We do not work for direct competitors within the same fiscal year.">Non firmiamo NDA reciproci con clausole asimmetriche. Non accettiamo success fee legati a operazioni che dobbiamo noi stessi raccomandare. Non lavoriamo per concorrenti diretti nello stesso anno fiscale.</p>
+      <p data-it="Il brand parla poco perché lo studio parla poco. La discrezione non è una posa: è un metodo." data-en="The brand speaks little because the firm speaks little. Discretion is not a pose — it is a method.">Il brand parla poco perché lo studio parla poco. La discrezione non è una posa: è un metodo.</p>
+    </div>
+    <div class="manifesto-side">
+      <div class="subhead lbl-side" data-it="Tre regole non negoziabili" data-en="Three non-negotiable rules">Tre regole non negoziabili</div>
+      <p data-it="01 · Restituiamo il fee se il perimetro non è chiaro." data-en="01 · We return the fee if the perimeter is unclear.">01 · Restituiamo il fee se il perimetro non è chiaro.</p>
+      <p data-it="02 · Niente success fee sulle operazioni che raccomandiamo." data-en="02 · No success fees on transactions we recommend.">02 · Niente success fee sulle operazioni che raccomandiamo.</p>
+      <p data-it="03 · Niente concorrenti diretti nello stesso anno fiscale." data-en="03 · No direct competitors within the same fiscal year.">03 · Niente concorrenti diretti nello stesso anno fiscale.</p>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNAL -->
+<section id="journal" class="light">
+  <div class="section-head">
+    <span class="num" style="color: var(--klein);">05 · JOURNAL</span>
+    <span class="label" style="color: var(--klein);" data-it="NOTE" data-en="NOTES">NOTE</span>
+  </div>
+  <h2 class="display section-title" style="color: var(--klein);" data-it="JOURNAL." data-en="JOURNAL.">JOURNAL.</h2>
+  <p class="journal-intro" data-it="Note brevi. Pubblicate quando serve. Mai per riempire un calendario editoriale." data-en="Short notes. Published when needed. Never to fill an editorial calendar.">Note brevi. Pubblicate quando serve. Mai per riempire un calendario editoriale.</p>
+  <div class="journal-grid">
+    <a class="journal-tile">
+      <div class="top-row"><span>N°001</span><span>03.2026</span></div>
+      <h3 data-it="Il board non è un pubblico." data-en="The board is not an audience.">Il board non è un pubblico.</h3>
+      <div class="arrow" data-it="Leggi →" data-en="Read →">Leggi →</div>
+    </a>
+    <a class="journal-tile">
+      <div class="top-row"><span>N°002</span><span>04.2026</span></div>
+      <h3 data-it="Quattro settimane di assessment, e perché non bastano mai tre." data-en="Four weeks of assessment, and why three are never enough.">Quattro settimane di assessment, e perché non bastano mai tre.</h3>
+      <div class="arrow" data-it="Leggi →" data-en="Read →">Leggi →</div>
+    </a>
+    <a class="journal-tile">
+      <div class="top-row"><span>N°003</span><span>05.2026</span></div>
+      <h3 data-it="Quando dire di no a un mandato." data-en="When to turn down an engagement.">Quando dire di no a un mandato.</h3>
+      <div class="arrow" data-it="Leggi →" data-en="Read →">Leggi →</div>
+    </a>
+  </div>
+</section>
+<!-- CONTATTI -->
+<section id="contatti">
+  <div class="section-head">
+    <span class="num">06 · CONTATTI</span>
+    <span class="label" data-it="SCRIVETECI" data-en="WRITE TO US">SCRIVETECI</span>
+  </div>
+  <h2 class="display section-title" data-it="PARLIAMONE." data-en="LET'S TALK.">PARLIAMONE.</h2>
+  <div class="contatti-content">
+    <div>
+      <p class="contatti-text" data-it="Non rispondiamo a form generici. Scriveteci direttamente. Una mail di tre righe è sufficiente: chi siete, cosa serve, entro quando." data-en="We do not reply to generic forms. Write to us directly. A three-line email is enough: who you are, what you need, by when.">Non rispondiamo a form generici. Scriveteci direttamente. Una mail di tre righe è sufficiente: chi siete, cosa serve, entro quando.</p>
+      <a href="mailto:barbara@masteryclc.com" class="contatti-cta" data-it="Scrivici →" data-en="Email us →">Scrivici →</a>
+    </div>
+    <div class="contatti-info">
+      <div class="founder-name">BARBARA CATTANI</div>
+      <div class="founder-role" data-it="Founder · C Level Advisor" data-en="Founder · C Level Advisor">Founder · C Level Advisor</div>
+      <div class="contact-list">
+        <div><span class="key">E.</span> <a href="mailto:barbara@masteryclc.com">barbara@masteryclc.com</a></div>
+        <div><span class="key">A.</span> Via San Vitale 12 — 40125 Bologna / Italia</div>
+        <div><span class="key">W.</span> <a href="#">masteryclc.com</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">MASTERY<br>CLC.</div>
+    <div class="footer-meta">
+      <div>N°001 · MMXXVI · V.1.0</div>
+      <div>C LEVEL CONSULTANCY</div>
+      <div>BOLOGNA / ITALIA</div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>P.IVA 04582910378</div>
+    <div data-it="© MMXXVI — Tutti i diritti riservati" data-en="© MMXXVI — All rights reserved">© MMXXVI — Tutti i diritti riservati</div>
+    <div>KLEIN BLUE · #002FA7</div>
+  </div>
+</footer>
+
+<script>
+  const itBtn = document.getElementById('lang-it');
+  const enBtn = document.getElementById('lang-en');
+  function setLanguage(lang) {
+    document.querySelectorAll('[data-it][data-en]').forEach(el => {
+      el.textContent = el.getAttribute('data-' + lang);
+    });
+    document.documentElement.lang = lang;
+    if (lang === 'it') { itBtn.classList.add('active'); enBtn.classList.remove('active'); }
+    else { enBtn.classList.add('active'); itBtn.classList.remove('active'); }
+  }
+  itBtn.addEventListener('click', () => setLanguage('it'));
+  enBtn.addEventListener('click', () => setLanguage('en'));
+</script>
+</body>
+</html>
